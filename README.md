@@ -7,12 +7,12 @@
 <br/>
 
 <a href="https://github.com/prashantxrai">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=22D3EE&center=true&vCenter=true&width=720&lines=Full-Stack+Systems+%26+Real-Time+Web+Architecture;Applied+AI+%26+Intelligent+Product+Engineering;IoT%2C+Geospatial+Analytics+%26+Real-World+Problem+Solving" alt="Focus areas" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=22D3EE&center=true&vCenter=true&width=740&lines=Full-Stack+Systems+%26+Real-Time+Web+Architecture;Applied+AI+%26+Intelligent+Product+Engineering;IoT%2C+Geospatial+Analytics+%26+Real-World+Problem+Solving" alt="Focus areas" />
 </a>
 
 <br/>
 
-<a href="https://portfolio-three-dun-czxo3kn9zw.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-View_Live_Site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://portfolio-three-dun-czxo3kn9zw.vercel.app/"><img src="https://img.shields.io/badge/Launch_Interactive_Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/prashant-rai-2b38a9212/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:prashantrai20045@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_Touch-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/prashantxrai"><img src="https://img.shields.io/badge/GitHub-prashantxrai-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -35,6 +35,16 @@ I am a **Computer Science Engineering student** (`B.Tech`, `8+ CGPA`) based in *
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
+### Animated Systems Architecture
+
+<div align="center">
+  <img src="./assets/system-architecture.svg" alt="Engineering & AI Systems Telemetry Architecture" width="100%" />
+</div>
+
+<br/>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 ### Featured Work
 
 | Project | Status | Overview & Architecture | Core Stack |
@@ -45,21 +55,42 @@ I am a **Computer Science Engineering student** (`B.Tech`, `8+ CGPA`) based in *
 | [**Mini-Lang Compiler & VM**](https://github.com/prashantxrai/Mini-Lang-Custom-Compiler-Bytecode-Virtual-Machine-) | `GitHub Project` | Custom programming language compiler front-end paired with a bytecode virtual machine—exploring lexical analysis, parsing, and execution runtimes. | `C / C++` · `Compilers` · `Bytecode VM` |
 
 <details>
-<summary><strong>Interactive Deep-Dive: Click to inspect project architectures &amp; design goals</strong></summary>
+<summary><strong>Interactive Deep-Dive: Click to inspect Signal Atlas architecture</strong></summary>
 <br/>
 
-- **Signal Atlas (`Built & Deployed`)**
-  - **Problem:** Seamless, low-latency team & peer communication with integrated media/file exchange.
-  - **Architecture:** Persistent WebSocket channels for real-time state sync, RESTful auth/session layer, and responsive React client.
-- **CivicPulse (`In Development` · [Repository](https://github.com/prashantxrai/civicpulse))**
-  - **Problem:** Fragmented civic issue reporting with slow manual triage.
-  - **Architecture:** Full-stack TypeScript application pairing geospatial issue mapping with AI-assisted categorization and resolution tracking.
-- **MineSafe AI (`SIH 2026 Project · Team Terraguard`)**
-  - **Problem:** Late detection of mine subsidence hazards puts lives and infrastructure at risk.
-  - **Architecture:** Multi-modal early-warning pipeline combining ESP32/IoT field telemetry, satellite imagery, PostGIS/Leaflet spatial layers, and predictive ML models.
-- **Mini-Lang Compiler & Bytecode VM (`GitHub Project` · [Repository](https://github.com/prashantxrai/Mini-Lang-Custom-Compiler-Bytecode-Virtual-Machine-))**
-  - **Problem:** Understanding how high-level syntax translates into deterministic machine execution.
-  - **Architecture:** Lexer, parser, AST/bytecode emitter, and custom stack-based virtual machine execution loop.
+- **Problem:** Seamless, low-latency peer & team communication with integrated file exchange.
+- **Pipeline:** `React Client` ⇄ `WebSocket Event Bus` ⇄ `Node.js / Express Auth & Media Layer`
+- **Status:** Built & Deployed.
+
+</details>
+
+<details>
+<summary><strong>Interactive Deep-Dive: Click to inspect CivicPulse architecture</strong></summary>
+<br/>
+
+- **Problem:** Fragmented civic issue reporting with slow manual triage and poor spatial visibility.
+- **Pipeline:** `Next.js + TypeScript UI` → `AI Issue Classification` → `GIS Spatial Indexing & Resolution Tracking`
+- **Repository:** [github.com/prashantxrai/civicpulse](https://github.com/prashantxrai/civicpulse) (`In Development`).
+
+</details>
+
+<details>
+<summary><strong>Interactive Deep-Dive: Click to inspect MineSafe AI architecture (SIH 2026)</strong></summary>
+<br/>
+
+- **Problem:** Late detection of mine subsidence hazards puts lives and infrastructure at risk.
+- **Pipeline:** `ESP32 IoT Sensors + Satellite Data` → `FastAPI Ingestion` → `PyTorch / XGBoost Risk Prediction` → `PostGIS + Leaflet Early-Warning Map`
+- **Team:** Team Terraguard (`SIH 2026 Project`).
+
+</details>
+
+<details>
+<summary><strong>Interactive Deep-Dive: Click to inspect Mini-Lang Compiler &amp; VM</strong></summary>
+<br/>
+
+- **Problem:** Translating custom high-level syntax into deterministic bytecode execution.
+- **Pipeline:** `Source Code` → `Lexer & Parser (AST)` → `Bytecode Emitter` → `Stack-Based Virtual Machine`
+- **Repository:** [github.com/prashantxrai/Mini-Lang-Custom-Compiler-Bytecode-Virtual-Machine-](https://github.com/prashantxrai/Mini-Lang-Custom-Compiler-Bytecode-Virtual-Machine-).
 
 </details>
 
@@ -90,7 +121,11 @@ Organized honestly by depth of experience—distinguishing production/project us
 ![Vercel](https://img.shields.io/badge/Vercel-0F172A?style=flat-square&logo=vercel&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=white)
 
-#### Learning (Actively Building Depth)
+<details>
+<summary><strong>Expand Learning &amp; Exploring Stack (Active Depth &amp; Hackathons)</strong></summary>
+<br/>
+
+**Learning (Actively Building Depth)**  
 ![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=10B981)
 ![PyTorch](https://img.shields.io/badge/PyTorch-0F172A?style=flat-square&logo=pytorch&logoColor=EE4C2C)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=F7931E)
@@ -99,7 +134,7 @@ Organized honestly by depth of experience—distinguishing production/project us
 ![PostGIS](https://img.shields.io/badge/PostGIS_&_GIS-0F172A?style=flat-square&logo=postgresql&logoColor=10B981)
 ![Leaflet](https://img.shields.io/badge/Leaflet_/_OSM-0F172A?style=flat-square&logo=leaflet&logoColor=199900)
 
-#### Exploring (Hackathons & Research)
+**Exploring (Hackathons & Research)**  
 ![YOLO](https://img.shields.io/badge/YOLO_/_CV-0F172A?style=flat-square&logo=opencv&logoColor=22D3EE)
 ![XGBoost](https://img.shields.io/badge/XGBoost-0F172A?style=flat-square&logo=python&logoColor=10B981)
 ![LLM Integration](https://img.shields.io/badge/LLM_Integration-0F172A?style=flat-square&logo=openai&logoColor=white)
@@ -107,6 +142,8 @@ Organized honestly by depth of experience—distinguishing production/project us
 ![Nebius AI](https://img.shields.io/badge/Nebius_AI-0F172A?style=flat-square&logo=icloud&logoColor=22D3EE)
 ![ESP32 & IoT](https://img.shields.io/badge/ESP32_&_IoT-0F172A?style=flat-square&logo=espressif&logoColor=E7352C)
 ![Satellite Data](https://img.shields.io/badge/Satellite_Telemetry-0F172A?style=flat-square&logo=nasa&logoColor=22D3EE)
+
+</details>
 
 <br/>
 
@@ -125,9 +162,13 @@ Organized honestly by depth of experience—distinguishing production/project us
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### GitHub Activity
+### GitHub Activity & Contribution Snake
 
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/prashantxrai/prashantxrai/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+
+<br/>
 
 <img src="https://github-readme-stats.vercel.app/api?username=prashantxrai&show_icons=true&hide_border=true&bg_color=0B1120&title_color=22D3EE&icon_color=10B981&text_color=CBD5E1&ring_color=22D3EE" height="165" alt="GitHub Stats" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=prashantxrai&hide_border=true&background=0B1120&ring=22D3EE&fire=10B981&currStreakLabel=22D3EE&sideNums=CBD5E1&currStreakNum=F8FAFC&sideLabels=94A3B8&dates=64748B" height="165" alt="GitHub Streak" />
@@ -152,7 +193,7 @@ Open to **internships, software engineering opportunities, technical collaborati
 
 - **Email:** [prashantrai20045@gmail.com](mailto:prashantrai20045@gmail.com)
 - **LinkedIn:** [linkedin.com/in/prashant-rai-2b38a9212](https://www.linkedin.com/in/prashant-rai-2b38a9212/)
-- **Portfolio:** [portfolio-three-dun-czxo3kn9zw.vercel.app](https://portfolio-three-dun-czxo3kn9zw.vercel.app/)
+- **Interactive Portfolio:** [portfolio-three-dun-czxo3kn9zw.vercel.app](https://portfolio-three-dun-czxo3kn9zw.vercel.app/)
 - **Instagram (Secondary):** [@prashantxrai](https://www.instagram.com/prashantxrai/)
 
 </details>
