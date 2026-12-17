@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Prashant Rai — Full-Stack Developer &amp; AI Systems Builder">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B12"/>
+      <stop offset="55%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#09151A"/>
+    </linearGradient>
+    <radialGradient id="glow-cyan" cx="82%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-emerald" cx="18%" cy="88%" r="44%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <pattern id="dot-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#334155" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="1200" height="320" rx="16" fill="url(#bg-grad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#dot-grid)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow-cyan)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow-emerald)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.25" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Top Accent Bar -->
+  <rect x="56" y="0" width="240" height="3" rx="1.5" fill="url(#accent-line)"/>
+
+  <!-- Right-side Architectural Card -->
+  <g transform="translate(805, 48)">
+    <rect width="339" height="224" rx="12" fill="#0D1424" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2"/>
+    <!-- Window Dots -->
+    <circle cx="22" cy="22" r="4.5" fill="#334155"/>
+    <circle cx="38" cy="22" r="4.5" fill="#334155"/>
+    <circle cx="54" cy="22" r="4.5" fill="#334155"/>
+    <text x="317" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">profile.config.ts</text>
+    <line x1="0" y1="40" x2="339" y2="40" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Code Lines -->
+    <text x="22" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#64748B">01</text>
+    <text x="48" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#22D3EE">const</text>
+    <text x="93" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#E2E8F0">engineer = {</text>
+
+    <text x="22" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#64748B">02</text>
+    <text x="64" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#94A3B8">role:</text>
+    <text x="110" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#10B981">"Product Builder"</text>
+    <text x="241" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#E2E8F0">,</text>
+
+    <text x="22" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#64748B">03</text>
+    <text x="64" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#94A3B8">focus:</text>
+    <text x="118" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#10B981">"Full-Stack &amp; AI"</text>
+    <text x="256" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#E2E8F0">,</text>
+
+    <text x="22" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#64748B">04</text>
+    <text x="64" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#94A3B8">domains:</text>
+    <text x="134" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#38BDF8">["Web", "GIS", "IoT"]</text>
+    <text x="296" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#E2E8F0">,</text>
+
+    <text x="22" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#64748B">05</text>
+    <text x="64" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#94A3B8">base:</text>
+    <text x="110" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#10B981">"Bhubaneswar, IN"</text>
+
+    <text x="22" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#64748B">06</text>
+    <text x="48" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#E2E8F0">};</text>
+  </g>
+
+  <!-- Left Content -->
+  <!-- Status Pill -->
+  <g transform="translate(56, 48)">
+    <rect width="318" height="28" rx="14" fill="#0F1D2E" stroke="#1E3A5F" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4" fill="#10B981"/>
+    <text x="28" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#A7F3D0">OPEN TO COLLABORATIONS &amp; ROLES</text>
+  </g>
+
+  <!-- Name -->
+  <text x="56" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1" fill="#F8FAFC">Prashant Rai</text>
+
+  <!-- Role Subtitle -->
+  <text x="56" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" fill="#22D3EE">Full-Stack Developer  <tspan fill="#475569">·</tspan>  AI Systems Builder  <tspan fill="#475569">·</tspan>  CS Engineering</text>
+
+  <!-- Executive Tagline -->
+  <text x="56" y="202" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" fill="#94A3B8">Engineering scalable applications, exploring intelligent systems, and</text>
+  <text x="56" y="225" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" fill="#94A3B8">building technology that solves real-world problems.</text>
+
+  <!-- Bottom Metadata Pills -->
+  <g transform="translate(56, 252)">
+    <rect width="176" height="28" rx="6" fill="#111827" stroke="#1F2937" stroke-width="1"/>
+    <text x="14" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#CBD5E1">B.Tech CSE · 8+ CGPA</text>
+
+    <rect x="188" width="128" height="28" rx="6" fill="#111827" stroke="#1F2937" stroke-width="1"/>
+    <text x="202" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#CBD5E1">SIH 2026 Team</text>
+
+    <rect x="328" width="174" height="28" rx="6" fill="#111827" stroke="#1F2937" stroke-width="1"/>
+    <text x="342" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#CBD5E1">GfG Campus Mantri</text>
+  </g>
+</svg>
