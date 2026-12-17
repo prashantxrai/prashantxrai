@@ -4,7 +4,13 @@
   <img src="./assets/hero-banner.svg" alt="Prashant Rai — Full-Stack Developer & AI Systems Builder" width="100%" />
 </a>
 
-<br/><br/>
+<br/>
+
+<a href="https://github.com/prashantxrai">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=22D3EE&center=true&vCenter=true&width=720&lines=Full-Stack+Systems+%26+Real-Time+Web+Architecture;Applied+AI+%26+Intelligent+Product+Engineering;IoT%2C+Geospatial+Analytics+%26+Real-World+Problem+Solving" alt="Focus areas" />
+</a>
+
+<br/>
 
 <a href="https://portfolio-three-dun-czxo3kn9zw.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-View_Live_Site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/prashant-rai-2b38a9212/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -37,6 +43,25 @@ I am a **Computer Science Engineering student** (`B.Tech`, `8+ CGPA`) based in *
 | [**CivicPulse**](https://github.com/prashantxrai/civicpulse) | `In Development` | Intelligent civic problem detection and resolution platform combining AI classification, full-stack workflows, and GIS mapping. | `TypeScript` · `Next.js` · `GIS` · `AI` |
 | **MineSafe AI** | `SIH 2026 Project` | AI-powered mine subsidence monitoring and early-warning system (*Team Terraguard*) integrating IoT sensor telemetry, satellite data, GIS, and predictive ML. | `Python` · `PyTorch` · `IoT / ESP32` · `PostGIS` · `Leaflet` |
 | [**Mini-Lang Compiler & VM**](https://github.com/prashantxrai/Mini-Lang-Custom-Compiler-Bytecode-Virtual-Machine-) | `GitHub Project` | Custom programming language compiler front-end paired with a bytecode virtual machine—exploring lexical analysis, parsing, and execution runtimes. | `C / C++` · `Compilers` · `Bytecode VM` |
+
+<details>
+<summary><strong>Interactive Deep-Dive: Click to inspect project architectures &amp; design goals</strong></summary>
+<br/>
+
+- **Signal Atlas (`Built & Deployed`)**
+  - **Problem:** Seamless, low-latency team & peer communication with integrated media/file exchange.
+  - **Architecture:** Persistent WebSocket channels for real-time state sync, RESTful auth/session layer, and responsive React client.
+- **CivicPulse (`In Development` · [Repository](https://github.com/prashantxrai/civicpulse))**
+  - **Problem:** Fragmented civic issue reporting with slow manual triage.
+  - **Architecture:** Full-stack TypeScript application pairing geospatial issue mapping with AI-assisted categorization and resolution tracking.
+- **MineSafe AI (`SIH 2026 Project · Team Terraguard`)**
+  - **Problem:** Late detection of mine subsidence hazards puts lives and infrastructure at risk.
+  - **Architecture:** Multi-modal early-warning pipeline combining ESP32/IoT field telemetry, satellite imagery, PostGIS/Leaflet spatial layers, and predictive ML models.
+- **Mini-Lang Compiler & Bytecode VM (`GitHub Project` · [Repository](https://github.com/prashantxrai/Mini-Lang-Custom-Compiler-Bytecode-Virtual-Machine-))**
+  - **Problem:** Understanding how high-level syntax translates into deterministic machine execution.
+  - **Architecture:** Lexer, parser, AST/bytecode emitter, and custom stack-based virtual machine execution loop.
+
+</details>
 
 <br/>
 
@@ -107,6 +132,10 @@ Organized honestly by depth of experience—distinguishing production/project us
 <img src="https://github-readme-stats.vercel.app/api?username=prashantxrai&show_icons=true&hide_border=true&bg_color=0B1120&title_color=22D3EE&icon_color=10B981&text_color=CBD5E1&ring_color=22D3EE" height="165" alt="GitHub Stats" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=prashantxrai&hide_border=true&background=0B1120&ring=22D3EE&fire=10B981&currStreakLabel=22D3EE&sideNums=CBD5E1&currStreakNum=F8FAFC&sideLabels=94A3B8&dates=64748B" height="165" alt="GitHub Streak" />
 
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=prashantxrai&bg_color=0B1120&color=22D3EE&line=10B981&point=F8FAFC&area=true&hide_border=true&radius=8" width="96%" alt="Contribution Activity Graph" />
+
 </div>
 
 <br/>
@@ -117,7 +146,13 @@ Organized honestly by depth of experience—distinguishing production/project us
 
 Open to **internships, software engineering opportunities, technical collaborations, and conversations around building impactful products**. Have an interesting idea or opportunity? Let's connect.
 
+<details>
+<summary><strong>Quick-Connect &amp; Collaboration Details (Click to expand)</strong></summary>
+<br/>
+
 - **Email:** [prashantrai20045@gmail.com](mailto:prashantrai20045@gmail.com)
 - **LinkedIn:** [linkedin.com/in/prashant-rai-2b38a9212](https://www.linkedin.com/in/prashant-rai-2b38a9212/)
 - **Portfolio:** [portfolio-three-dun-czxo3kn9zw.vercel.app](https://portfolio-three-dun-czxo3kn9zw.vercel.app/)
-- **Instagram:** [@prashantxrai](https://www.instagram.com/prashantxrai/)
+- **Instagram (Secondary):** [@prashantxrai](https://www.instagram.com/prashantxrai/)
+
+</details>
