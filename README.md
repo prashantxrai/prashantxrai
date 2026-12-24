@@ -27,7 +27,7 @@
 
 > *"My mission is to bridge the gap between technology and real-world problems by building intelligent, scalable, and impactful software solutions. I believe in learning by building, experimenting with emerging technologies, and turning ambitious ideas into practical products that create meaningful value."*
 
-I am a **Computer Science Engineering student** (`B.Tech`, `8+ CGPA`) based in **Bhubaneswar, Odisha, India**, focused on **full-stack software engineering, AI integration, and applied systems**. Rather than treating code as an academic exercise, I build end-to-end products—combining clean web architectures, real-time communication, geospatial data, and machine learning.
+I am a **Computer Science Engineering student** (`B.Tech`, `8+ CGPA`) based in **Ranchi, Jharkhand, India**, focused on **full-stack software engineering, AI integration, and applied systems**. Rather than treating code as an academic exercise, I build end-to-end products—combining clean web architectures, real-time communication, geospatial data, and machine learning.
 
 **Core Focus Areas:** `Full-Stack Engineering` · `AI / ML Integration` · `IoT & Geospatial Systems` · `Cloud Computing` · `Cybersecurity Fundamentals` · `DSA & System Design`
 
@@ -52,7 +52,7 @@ I am a **Computer Science Engineering student** (`B.Tech`, `8+ CGPA`) based in *
 | **Signal Atlas** | `Built & Deployed` | Real-time communication platform featuring low-latency messaging, user authentication, file sharing, and interactive collaboration workflows. | `React` · `Node.js` · `WebSockets` · `REST APIs` |
 | [**CivicPulse**](https://github.com/prashantxrai/civicpulse) | `In Development` | Intelligent civic problem detection and resolution platform combining AI classification, full-stack workflows, and GIS mapping. | `TypeScript` · `Next.js` · `GIS` · `AI` |
 | **MineSafe AI** | `SIH 2026 Project` | AI-powered mine subsidence monitoring and early-warning system (*Team Terraguard*) integrating IoT sensor telemetry, satellite data, GIS, and predictive ML. | `Python` · `PyTorch` · `IoT / ESP32` · `PostGIS` · `Leaflet` |
-| [**Mini-Lang Compiler & VM**](https://github.com/prashantxrai/Mini-Lang-Custom-Compiler-Bytecode-Virtual-Machine-) | `GitHub Project` | Custom programming language compiler front-end paired with a bytecode virtual machine—exploring lexical analysis, parsing, and execution runtimes. | `C / C++` · `Compilers` · `Bytecode VM` |
+| [**Mini-Lang Compiler & VM**](https://github.com/prashantxrai/mini-lang-compiler-vm) | `GitHub Project` | Custom programming language compiler front-end paired with a bytecode virtual machine—exploring lexical analysis, parsing, and execution runtimes. | `C / C++` · `Compilers` · `Bytecode VM` |
 
 <details>
 <summary><strong>Interactive Deep-Dive: Click to inspect Signal Atlas architecture</strong></summary>
@@ -90,7 +90,7 @@ I am a **Computer Science Engineering student** (`B.Tech`, `8+ CGPA`) based in *
 
 - **Problem:** Translating custom high-level syntax into deterministic bytecode execution.
 - **Pipeline:** `Source Code` → `Lexer & Parser (AST)` → `Bytecode Emitter` → `Stack-Based Virtual Machine`
-- **Repository:** [github.com/prashantxrai/Mini-Lang-Custom-Compiler-Bytecode-Virtual-Machine-](https://github.com/prashantxrai/Mini-Lang-Custom-Compiler-Bytecode-Virtual-Machine-).
+- **Repository:** [github.com/prashantxrai/mini-lang-compiler-vm](https://github.com/prashantxrai/mini-lang-compiler-vm).
 
 </details>
 
